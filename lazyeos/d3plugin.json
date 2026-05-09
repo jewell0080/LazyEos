@@ -1,0 +1,6 @@
+{
+  "name": "LazyEOS",
+  "description": "Program ETC EOS cues from disguise cue tags via OSC — DMX fixture control",
+  "version": "v1 r0805260001",
+  "entry": "index.html"
+}
